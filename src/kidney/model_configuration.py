@@ -24,6 +24,7 @@ FORMULA_GAGS = "{y} ~ (1|rat) + gtyp + age + sex + gtyp:age + gtyp:sex"
 FORMULA_GAGSGAS = (
     "{y} ~ (1|rat) + gtyp + age + sex + gtyp:age + gtyp:sex + gtyp:age:sex"
 )
+FORMULA_GASFULL = "{y} ~ (1|rat) + gtyp * age * sex"
 FORMULA_GAGS_NO_RAT = "{y} ~ gtyp + age + sex + gtyp:age + gtyp:sex"
 FORMULA_BLOOD_GLUCOSE = "censored(log_value, too_high) ~ (0 + gtyp|rat) + stage + gtyp + sex + stage:gtyp + stage:sex"
 FORMULA_BIOCHEM_ABS = bmb.Formula(
@@ -44,13 +45,13 @@ MODEL_CONFIGS = (
     ),
     ModelConfig(
         "bfi_vehicle",
-        FORMULA_GAGS,
+        FORMULA_GASFULL,
         PREPARED_FILES["bfi_vehicle"],
         "log_bfi_change",
     ),
     ModelConfig(
         "bfi_empa",
-        FORMULA_GAGS,
+        FORMULA_GASFULL,
         PREPARED_FILES["bfi_empa"],
         "log_bfi_change",
     ),
