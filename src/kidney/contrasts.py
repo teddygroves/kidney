@@ -11,25 +11,42 @@ AGES = ("adult", "young")
 def get_t_groups(idata):
     """Linear predictor of each group relative to fa/+,female,adult.
 
-    Terms shared by all groups (e.g. Intercept, band, activity_type) cancel in
+    Works for models with terms gtyp + age + sex + gtyp:age + gtyp:sex and,
+    optionally, age:sex and gtyp:age:sex (i.e. the full gtyp*age*sex model).
+    Optional terms that are absent from the posterior count as zero.
+
+    Assumes treatment coding with reference levels gtyp=fa/+, age=Adult,
+    sex=F. Terms shared by all groups (e.g. Intercept, rat effects) cancel in
     contrasts, so they are left out.
     """
+    posterior = idata.posterior
 
-    def term(name):
-        # Each categorical term has a single non-reference level
-        return idata.posterior[name].isel({f"{name}_dim": 0}, drop=True)
+    def term(name, optional=False):
+        if name not in posterior:
+            if optional:
+                return 0
+            raise KeyError(f"Term {name} not found in posterior")
+        dim = f"{name}_dim"
+        # Each categorical term must have a single non-reference level. This
+        # fails if e.g. gtyp:age:sex is included without age:sex, in which
+        # case the three-way term has several columns.
+        if posterior.sizes[dim] != 1:
+            raise ValueError(f"Expected one coefficient for {name}, found {posterior.sizes[dim]}")
+        return posterior[name].isel({dim: 0}, drop=True)
 
     g, a, s = term("gtyp"), term("age"), term("sex")
     ga, gs = term("gtyp:age"), term("gtyp:sex")
+    as_ = term("age:sex", optional=True)
+    gas = term("gtyp:age:sex", optional=True)
     return {
         "fa/+,female,adult": 0 * g,
         "fa/+,female,young": a,
         "fa/+,male,adult": s,
-        "fa/+,male,young": s + a,
+        "fa/+,male,young": s + a + as_,
         "fa/fa,female,adult": g,
         "fa/fa,female,young": g + a + ga,
         "fa/fa,male,adult": g + s + gs,
-        "fa/fa,male,young": g + s + gs + a + ga,
+        "fa/fa,male,young": g + s + gs + a + ga + as_ + gas,
     }
 
 def get_t_groups_power_baseline(idata, band="canon"):
@@ -171,6 +188,15 @@ def get_gtyp_given_sex_age(t_groups):
         "fa/fa - fa/+, male": gtyp_diff(t_groups, sexes=["male"]),
         "fa/fa - fa/+, adult": gtyp_diff(t_groups, ages=["adult"]),
         "fa/fa - fa/+, young": gtyp_diff(t_groups, ages=["young"]),
+    }
+
+def get_gtyp_given_sex_and_age(t_groups, sexes=SEXES, ages=AGES):
+    """Genotype effect within each sex/age pair (needs age:sex and gtyp:age:sex
+    terms in the model to differ from the additive sex and age effects)."""
+    return {
+        f"fa/fa - fa/+, {sex}, {age}": gtyp_diff(t_groups, sexes=[sex], ages=[age])
+        for sex in sexes
+        for age in ages
     }
 
 def get_sex_given_gtyp_age(t_groups):
