@@ -1,6 +1,8 @@
 import numpy as np
 import polars as pl
 
+BLOOD_GLUCOSE_EXCLUDED_RATS = ("20241024b",)
+
 
 def standardise(x: pl.Expr) -> pl.Expr:
     """Standardize a polars expression."""
@@ -272,7 +274,10 @@ def prepare_biochem(
 
 
 def prepare_blood_glucose(biochem):
-    msts = biochem.filter(variable="blood_glucose")
+    msts = biochem.filter(
+        pl.col("variable").eq("blood_glucose")
+        & ~pl.col("rat").is_in(BLOOD_GLUCOSE_EXCLUDED_RATS)
+    )
     top_value = (
         msts["value"].max() + 0.5
     )  # assume that oversaturated measurements were at least this high
