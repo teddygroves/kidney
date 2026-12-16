@@ -12,9 +12,8 @@ echo "Step 2: Fitting models..."
 uv run scripts/run_mcmc.py
 uv run scripts/run_mcmc_new.py
 
-echo "Step 3: Executing notebook..."
-uv run jupyter execute --inplace notebooks/analyse\ fits.ipynb
-uv run jupyter execute --inplace notebooks/ppc_biochem_bodyweight.ipynb
+echo "Step 3: Executing notebooks..."
+uv run jupyter execute --inplace notebooks/ppc_biochem_bodyweight_combined.ipynb
 uv run jupyter execute --inplace notebooks/blood\ glucose.ipynb
 uv run jupyter execute --inplace notebooks/analyse\ fits-bfi-new.ipynb
 uv run jupyter execute --inplace notebooks/analyse\ fits-BodyWeight_overall_effects.ipynb

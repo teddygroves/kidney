@@ -244,7 +244,6 @@ rat,age,gtyp,sex,stage,variable,value
 20241023a,Adult,fa/+,M,empa_minus_vehicle,plasma_na,12.0
 20241023b,Adult,fa/fa,F,empa_minus_vehicle,plasma_na,12.0
 20241024a,Adult,fa/fa,F,empa_minus_vehicle,plasma_na,8.0
-20241024b,Adult,fa/+,M,empa_minus_vehicle,plasma_na,
 20241025a,Adult,fa/fa,F,empa_minus_vehicle,plasma_na,8.0
 20241028a,Adult,fa/fa,M,empa_minus_vehicle,plasma_na,8.0
 20241029a,Adult,fa/fa,M,empa_minus_vehicle,plasma_na,20.0
@@ -280,7 +279,6 @@ rat,age,gtyp,sex,stage,variable,value
 20241023a,Adult,fa/+,M,empa_minus_vehicle,urine_flow,12.3
 20241023b,Adult,fa/fa,F,empa_minus_vehicle,urine_flow,12.5
 20241024a,Adult,fa/fa,F,empa_minus_vehicle,urine_flow,13.2
-20241024b,Adult,fa/+,M,empa_minus_vehicle,urine_flow,
 20241025a,Adult,fa/fa,F,empa_minus_vehicle,urine_flow,9.400000000000002
 20241028a,Adult,fa/fa,M,empa_minus_vehicle,urine_flow,10.900000000000006
 20241029a,Adult,fa/fa,M,empa_minus_vehicle,urine_flow,7.699999999999999
@@ -316,7 +314,6 @@ rat,age,gtyp,sex,stage,variable,value
 20241023a,Adult,fa/+,M,empa_minus_vehicle,excretion_na,
 20241023b,Adult,fa/fa,F,empa_minus_vehicle,excretion_na,0.8607
 20241024a,Adult,fa/fa,F,empa_minus_vehicle,excretion_na,0.3696
-20241024b,Adult,fa/+,M,empa_minus_vehicle,excretion_na,
 20241025a,Adult,fa/fa,F,empa_minus_vehicle,excretion_na,1.2416
 20241028a,Adult,fa/fa,M,empa_minus_vehicle,excretion_na,0.9962
 20241029a,Adult,fa/fa,M,empa_minus_vehicle,excretion_na,0.2105999999999999
@@ -352,8 +349,7 @@ rat,age,gtyp,sex,stage,variable,value
 20241023a,Adult,fa/+,M,empa_minus_vehicle,excretion_glucose,4.219
 20241023b,Adult,fa/fa,F,empa_minus_vehicle,excretion_glucose,3.596
 20241024a,Adult,fa/fa,F,empa_minus_vehicle,excretion_glucose,3.5200000000000005
-20241024b,Adult,fa/+,M,empa_minus_vehicle,excretion_glucose,
-20241025a,Adult,fa/fa,F,empa_minus_vehicle,excretion_glucose,2.0009999999999994
+20241025a,Adult,fa/fa,F,empa_minus_vehicle,excretion_glucose,2.000999999999999
 20241028a,Adult,fa/fa,M,empa_minus_vehicle,excretion_glucose,4.338000000000001
 20241029a,Adult,fa/fa,M,empa_minus_vehicle,excretion_glucose,2.571
 20241029b,Adult,fa/+,F,empa_minus_vehicle,excretion_glucose,1.891
@@ -388,7 +384,6 @@ rat,age,gtyp,sex,stage,variable,value
 20241023a,Adult,fa/+,M,empa,plasma_na,116.0
 20241023b,Adult,fa/fa,F,empa,plasma_na,124.0
 20241024a,Adult,fa/fa,F,empa,plasma_na,112.0
-,,,,empa,,
 20241025a,Adult,fa/fa,F,empa,plasma_na,112.0
 20241028a,Adult,fa/fa,M,empa,plasma_na,120.0
 20241029a,Adult,fa/fa,M,empa,plasma_na,116.0
@@ -424,7 +419,6 @@ rat,age,gtyp,sex,stage,variable,value
 20241023a,Adult,fa/+,M,empa,urine_flow,16.3
 20241023b,Adult,fa/fa,F,empa,urine_flow,40.4
 20241024a,Adult,fa/fa,F,empa,urine_flow,28.6
-,,,,empa,,
 20241025a,Adult,fa/fa,F,empa,urine_flow,36.7
 20241028a,Adult,fa/fa,M,empa,urine_flow,75.2
 20241029a,Adult,fa/fa,M,empa,urine_flow,8.7
@@ -460,7 +454,6 @@ rat,age,gtyp,sex,stage,variable,value
 20241023a,Adult,fa/+,M,empa,excretion_na,
 20241023b,Adult,fa/fa,F,empa,excretion_na,2.0604
 20241024a,Adult,fa/fa,F,empa,excretion_na,1.2012
-,,,,empa,,
 20241025a,Adult,fa/fa,F,empa,excretion_na,2.7158
 20241028a,Adult,fa/fa,M,empa,excretion_na,4.2112
 20241029a,Adult,fa/fa,M,empa,excretion_na,0.2435999999999999
@@ -496,7 +489,6 @@ rat,age,gtyp,sex,stage,variable,value
 20241023a,Adult,fa/+,M,empa,excretion_glucose,5.3790000000000004
 20241023b,Adult,fa/fa,F,empa,excretion_glucose,12.524000000000001
 20241024a,Adult,fa/fa,F,empa,excretion_glucose,8.294
-,,,,empa,,
 20241025a,Adult,fa/fa,F,empa,excretion_glucose,11.01
 20241028a,Adult,fa/fa,M,empa,excretion_glucose,21.056
 20241029a,Adult,fa/fa,M,empa,excretion_glucose,2.871
@@ -532,7 +524,6 @@ rat,age,gtyp,sex,stage,variable,value
 20241023a,Adult,fa/+,M,log_empa_minus_log_vehicle,plasma_na,0.109199291964992
 20241023b,Adult,fa/fa,F,log_empa_minus_log_vehicle,plasma_na,0.10178269430994291
 20241024a,Adult,fa/fa,F,log_empa_minus_log_vehicle,plasma_na,0.07410797215372167
-20241024b,Adult,fa/+,M,log_empa_minus_log_vehicle,plasma_na,
 20241025a,Adult,fa/fa,F,log_empa_minus_log_vehicle,plasma_na,0.07410797215372167
 20241028a,Adult,fa/fa,M,log_empa_minus_log_vehicle,plasma_na,0.06899287148695166
 20241029a,Adult,fa/fa,M,log_empa_minus_log_vehicle,plasma_na,0.1892419996385284
@@ -568,7 +559,6 @@ rat,age,gtyp,sex,stage,variable,value
 20241023a,Adult,fa/+,M,log_empa_minus_log_vehicle,urine_flow,1.4048707466928263
 20241023b,Adult,fa/fa,F,log_empa_minus_log_vehicle,urine_flow,0.37020309613978464
 20241024a,Adult,fa/fa,F,log_empa_minus_log_vehicle,urine_flow,0.6190392084062233
-20241024b,Adult,fa/+,M,log_empa_minus_log_vehicle,urine_flow,
 20241025a,Adult,fa/fa,F,log_empa_minus_log_vehicle,urine_flow,0.29589005286961045
 20241028a,Adult,fa/fa,M,log_empa_minus_log_vehicle,urine_flow,0.15659159971222003
 20241029a,Adult,fa/fa,M,log_empa_minus_log_vehicle,urine_flow,2.163323025660538
@@ -604,7 +594,6 @@ rat,age,gtyp,sex,stage,variable,value
 20241023a,Adult,fa/+,M,log_empa_minus_log_vehicle,excretion_na,
 20241023b,Adult,fa/fa,F,log_empa_minus_log_vehicle,excretion_na,0.5408286131705479
 20241024a,Adult,fa/fa,F,log_empa_minus_log_vehicle,excretion_na,0.3677247801253174
-20241024b,Adult,fa/+,M,log_empa_minus_log_vehicle,excretion_na,
 20241025a,Adult,fa/fa,F,log_empa_minus_log_vehicle,excretion_na,0.6109710995095059
 20241028a,Adult,fa/fa,M,log_empa_minus_log_vehicle,excretion_na,0.2699202850192237
 20241029a,Adult,fa/fa,M,log_empa_minus_log_vehicle,excretion_na,1.9990199743692612
@@ -640,7 +629,6 @@ rat,age,gtyp,sex,stage,variable,value
 20241023a,Adult,fa/+,M,log_empa_minus_log_vehicle,excretion_glucose,1.5340824781728324
 20241023b,Adult,fa/fa,F,log_empa_minus_log_vehicle,excretion_glucose,0.33845439782520437
 20241024a,Adult,fa/fa,F,log_empa_minus_log_vehicle,excretion_glucose,0.5523478339075514
-20241024b,Adult,fa/+,M,log_empa_minus_log_vehicle,excretion_glucose,
 20241025a,Adult,fa/fa,F,log_empa_minus_log_vehicle,excretion_glucose,0.20057987306528524
 20241028a,Adult,fa/fa,M,log_empa_minus_log_vehicle,excretion_glucose,0.23069957186594214
 20241029a,Adult,fa/fa,M,log_empa_minus_log_vehicle,excretion_glucose,2.258633205464863
