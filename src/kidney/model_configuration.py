@@ -14,6 +14,7 @@ class ModelConfig:
     outcome: str
     family: str = "gaussian"
     priors: dict[str, bmb.Prior] | None = None
+    target_accept: float = 0.95
 
     def __post_init__(self):
         if isinstance(self.formula, str):

@@ -605,7 +605,7 @@ rat,age,gtyp,sex,stage,variable,value
 20241021b,Adult,fa/+,F,log_empa_minus_log_vehicle,excretion_na,
 20240813a,Young,fa/fa,M,log_empa_minus_log_vehicle,excretion_glucose,-0.472089562229733
 20240814a,Young,fa/fa,M,log_empa_minus_log_vehicle,excretion_glucose,0.059272831612989574
-20240815a,Young,fa/+,F,log_empa_minus_log_vehicle,excretion_glucose,0.48770320634513664
+20240815a,Young,fa/+,F,log_empa_minus_log_vehicle,excretion_glucose,0.48770320634513686
 20240815b,Young,fa/fa,F,log_empa_minus_log_vehicle,excretion_glucose,-0.13423537012631703
 20240816a,Young,fa/fa,F,log_empa_minus_log_vehicle,excretion_glucose,0.10903024454678878
 20240816b,Young,fa/+,F,log_empa_minus_log_vehicle,excretion_glucose,0.7381379330766935

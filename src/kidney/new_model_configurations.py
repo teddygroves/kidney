@@ -85,6 +85,7 @@ MODEL_CONFIGS = (
         "activity type counts",
         family="multinomial",
         priors=PRIORS_BAT,
+        target_accept=0.99,
     ),
     ModelConfig(
         "baseline_activity_types_empa",
@@ -93,5 +94,6 @@ MODEL_CONFIGS = (
         "activity type counts",
         family="multinomial",
         priors=PRIORS_BAT,
+        target_accept=0.99,
     ),
 )

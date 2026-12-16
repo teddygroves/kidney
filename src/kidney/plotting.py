@@ -38,7 +38,7 @@ def plot_ppc(
 ):
     qlow, qhigh = (
         idata.posterior_predictive[ycol]
-        .quantile([0.01, 0.99], dim=["chain", "draw"])
+        .quantile([0.025, 0.975], dim=["chain", "draw"])
         .to_numpy()
     )
 
@@ -144,7 +144,7 @@ def plot_ppc_multinomial(
     yrep = idata.posterior_predictive[ycol]
     frac_rep = yrep / yrep.sum(f"{ycol}_dim")
     qlow, qhigh = (
-        frac_rep.quantile([0.01, 0.99], dim=["chain", "draw"])
+        frac_rep.quantile([0.025, 0.975], dim=["chain", "draw"])
         .transpose("quantile", "__obs__", f"{ycol}_dim")
         .to_numpy()
     )

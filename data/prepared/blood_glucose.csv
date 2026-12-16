@@ -70,8 +70,6 @@ value,rat,stage,age,gtyp,sex,too_high,log_value
 17.2,20241024a,beforeAnesthesia,Adult,fa/fa,F,none,2.8449093838194073
 25.2,20241024a,vehicle,Adult,fa/fa,F,none,3.2268439945173775
 24.8,20241024a,empa,Adult,fa/fa,F,none,3.2108436531709366
-8.0,20241024b,beforeAnesthesia,Adult,fa/+,M,none,2.0794415416798357
-18.3,20241024b,empa,Adult,fa/+,M,none,2.9069010598473755
 33.7,20241025a,beforeAnesthesia,Adult,fa/fa,F,right,3.517497837358316
 27.5,20241025a,vehicle,Adult,fa/fa,F,none,3.3141860046725258
 21.95,20241025a,empa,Adult,fa/fa,F,none,3.08876713952118
